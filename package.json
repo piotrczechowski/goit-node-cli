@@ -1,0 +1,14 @@
+{
+  "name": "hw2",
+  "version": "1.0.0",
+  "description": "CLI contacts manager",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "commander": "^14.0.1",
+    "uuid": "^13.0.0"
+  }
+}
